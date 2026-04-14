@@ -1,0 +1,55 @@
+name Shaikh Ayan Dilawar
+number 9021137921
+email ayanshaikh0054@gmail.com
+GitHub https://github.com/Ayan0054
+LinkedIn https://www.linkedin.com/in/shaikh-ayan-dilawar/
+
+Career Objective
+To secure a challenging role in a reputable organisation where I can utilise my skills, contribute to its
+success, and grow professionally.
+
+Projects
+
+PrintifyAI https://github.com/Ayan0054/Printfy
+Developed a scalable full-stack print-on-demand platform with AI-generated artwork, product customization, and e-commerce functionality; implemented secure Stripe payments, optimized image processing via Cloudinary and external APIs, using React, TypeScript, Node.js, and MongoDB.
+
+Team-Sync — Collaborative Project Management Platform https://github.com/Ayan0054/Team-Sync
+Developed a scalable collaborative project management application with workspace-level organization, task tracking, and role-based permissions; integrated Google OAuth for secure authentication using React, TypeScript, Node.js, Express, and MongoDB.
+
+AI-Powered IoT System for Early Detection and Forecasting of Urban Water ContaminationBuilt an end-to-end AI-powered water
+https://github.com/Ayan0054/water-quality-dashboard
+ monitoring system combining IoT and machine learning, enabling real-time data ingestion, predictive analytics using LSTM, and automated alerting via Twilio; designed scalable REST APIs and interactive dashboards for monitoring and decision-making.
+
+NASA Mission Explorer https://github.com/Ayan0054/nasa-mission-explorer
+Built a NASA data explorer application integrating multiple APIs to display real-time astronomy content (APOD, random images, space facts); implemented backend services with caching, error handling, and dynamic data processing for improved performance and reliability.
+
+E-Submission System https://github.com/Ayan0054/E-Submission_System
+Built a full-stack digital submission platform with secure file uploads, role-based access control, and real-time tracking; designed scalable backend APIs and optimized data handling for efficient submission management.
+
+
+Achievements
+
+December 2025 Reached Legend Tier in Google Cloud Arcade by completing 600+ labs and earning 155 skill badges, showcasing advanced practical skills in Google Cloud technologies and scalable solution development.
+
+LetsUpgrade Gold Milestone (Dec 2025): Earned Gold-level recognition in the Student Ambassador Program for consistent contribution, community building, and promoting large-scale tech upskilling initiatives.
+
+Hacktoberfest 2025 (Oct 2025): Earned Super Contributor recognition by contributing 6+ validated pull requests to global open-source projects, showcasing strong Git, collaboration, and code integration skills.
+
+June 2025: Copyright Registration– ”Traffic Control System Using Machine Learning and Image Processing”, Government of India.
+
+Oct 2024: NASA Space Apps Challenge– Awarded “Galactic Problem Solver” certificate for global
+hackathon participation
+
+
+certification setion add all store in certification folder 
+
+
+technologies add all technologies they are use in my project 
+
+connect whatapp 9021137921
+Instagram ig_ayan-ds
+discord https://discord.com/users/ayanshaikh054
+x.com https://x.com/ayanshaikh0054
+telegram https://t.me/Ayan0054
+
+
